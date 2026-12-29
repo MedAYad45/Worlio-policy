@@ -4,41 +4,251 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Worlio</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
   <style>
     :root { color-scheme: dark; }
     body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #0b0b0b; color: #f4f4f4; }
-    main { max-width: 820px; margin: 0 auto; padding: 40px 20px 72px; }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 72px; }
+    .brand { display: flex; justify-content: center; margin: 8px 0 18px; }
+    .brand img { width: 92px; height: 92px; border-radius: 22px; object-fit: cover; }
+    .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+    .langs button {
+      font-family: Arial, sans-serif; font-size: 14px; color: #f4f4f4; background: #1a1a1a;
+      border: 1px solid #3a3a3a; border-radius: 999px; padding: 7px 12px; cursor: pointer;
+    }
+    .langs button[aria-pressed="true"] { background: #f4af47; color: #1a1204; border-color: #f4af47; }
     h1 { font-family: Arial, sans-serif; font-size: 32px; margin: 0 0 8px; }
     .meta { color: #c8c8c8; margin-bottom: 28px; }
     h2 { font-family: Arial, sans-serif; color: #f4af47; font-size: 20px; margin: 28px 0 8px; }
     p { line-height: 1.65; font-size: 17px; }
     a { color: #f4af47; }
     footer { margin-top: 40px; color: #aaa; font-family: Arial, sans-serif; font-size: 14px; }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 29 December 2026</p>
-    <h2>1. Who we are</h2>
-<p>Worlio (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates the Worlio web and mobile experiences at worl.io, including the Worlio Pi edition integrated with Pi Network. This Privacy Policy explains what personal data we collect, why we collect it, how we use and share it, how long we keep it, and the choices available to you. It applies to customers, providers, and visitors. By using Worlio you acknowledge this policy. Our Terms of Service explain the rules for using the platform, including held ticket payments.</p><h2>2. Scope of this policy</h2>
-<p>This policy covers Worlio websites, the Flutter web app, and the mobile apps. It covers customer mode, provider mode, and related admin tools that process personal data. It does not replace Pi Network&#x27;s own privacy policy. When you sign in or pay with Pi, Pi Network processes data under its policies. Public pages you choose to publish, such as a listing or public profile fields, may be visible to other users.</p><h2>3. Information we collect</h2>
-<p>We may collect: (a) account data, such as display name, email, Pi username, Pi user id, profile photo, language, role, and preferences; (b) provider data, such as business profile, listings, event or trip details, payout Pi identity, and payout status; (c) transaction data, such as bookings, orders, tickets, amounts, fees, payment identifiers, memos, settlement status, and support requests; (d) communications, such as chats and messages you send through Worlio; (e) device and technical data, such as app version, language, approximate location when you enable location features, IP address, and diagnostics needed for security and performance; and (f) consent records, such as the privacy version you accepted and the time of acceptance. We do not ask for, collect, or store your Pi wallet seed, recovery phrase, or private keys.</p><h2>4. How we use information</h2>
-<p>We use personal data to create and secure accounts, provide marketplace, events, shops, news, wallet, and messaging features, issue and display tickets, process payments, hold and later release or refund eligible ticket funds, calculate platform fees, prevent fraud and duplicate payouts, provide support, send service notifications, comply with law, and improve reliability. We do not sell personal information. We do not use your wallet recovery phrase for any purpose, because we never receive it.</p><h2>5. Pi Network identity</h2>
-<p>In Worlio Pi, sign-in uses Pi.authenticate and server verification through the Pi Platform. We store your Pi user id and username to link your Worlio profile and to route eligible payouts to the Pi account you confirm. Identity status shown in the app reflects a successful Pi Platform check for Worlio. Any KYC process operated by Pi Network is governed by Pi Network, not by document uploads to Worlio. You can review or withdraw Pi consent scopes in the Pi app where Pi Network provides that control.</p><h2>6. Payments</h2>
-<p>Pi payments from a user to the app are started in Pi Browser or Sandbox through the Pi SDK and confirmed on our servers with the Pi Platform API. We process payment identifiers, amounts, memos, wallet references assigned by Pi, and completion status to deliver tickets, products, or services and to keep an accurate settlement record. We store the amounts, fees, and payout status needed to show held, releasable, paid, or refunded earnings. We never ask for your wallet recovery phrase.</p><h2>7. Held ticket payments</h2>
-<p>When you buy an event or guided-trip ticket with Pi, the payment is received by Worlio&#x27;s app wallet. We keep a settlement record that links the buyer, the provider, the ticket order, the gross amount, the platform fee, and the net provider amount. While the funds are held, we use this record to show the buyer that the payment is held and to show the provider the earning before it is paid out. We retain payment and settlement records as needed to complete a later release or refund, resolve a dispute, prevent a second payout, and meet accounting or legal duties. The release and refund rules are described in the Terms of Service.</p><h2>8. Provider payout data</h2>
-<p>If you are a provider, we process the Pi identity and payout destination you confirm, payout status, and earnings records. A payout is sent only to the recipient address assigned by Pi for that App-to-User payment. We may keep payout identifiers and ledger references to prove that a payment was completed once. Other users do not see your private payout details, except information that is already public on the Pi ledger or that you choose to publish.</p><h2>9. Sharing and processors</h2>
-<p>We share data only as needed to run Worlio: infrastructure providers such as hosting, database, and notification services; Pi Network for authentication and payments you initiate; and authorities when legally required. Service providers may process data only to provide their service to us. We do not sell personal information. Content you publish, such as listings, posts, and public profile fields, may be visible to other users according to your privacy settings. A provider may see the order and ticket information needed to fulfill your purchase.</p><h2>10. Public ledger data</h2>
-<p>Pi payments and payouts may be recorded on the Pi ledger. Wallet addresses, amounts, memos, and transaction identifiers can be publicly visible. Worlio cannot erase a confirmed ledger record. If you ask us to delete account data, we will delete or anonymize data we control, while ledger records and records we must keep for security, disputes, or law may remain.</p><h2>11. Retention and security</h2>
-<p>We retain account data while your account is active. We retain orders, tickets, payment identifiers, and settlement records for as long as needed to provide the service, complete held payments, handle refunds or disputes, prevent fraud, and meet legal or accounting duties. We apply technical and organizational measures appropriate to the risk, including access controls, server-side payment confirmation, and encrypted transport. No method of transmission or storage is 100% secure. Please protect your devices and your Pi account.</p><h2>12. Your rights</h2>
-<p>Depending on your region, you may request access, correction, deletion, or export of your personal data, and object to or restrict certain processing. You can update profile privacy settings in the app. To exercise a right, contact us using the details below. We may need to verify your identity before acting on a request. Some records, such as completed payment and settlement records, may be kept where the law or a legitimate security need requires it. You may also withdraw Pi consent scopes in the Pi app where that control is available.</p><h2>13. Children</h2>
-<p>Worlio is not directed at children under 13, or the higher minimum age required in your country. We do not knowingly collect personal data from children. If you believe a child has provided data, contact us and we will take appropriate steps to delete it.</p><h2>14. Changes to this policy</h2>
-<p>We may update this Privacy Policy to reflect product, legal, or security changes, including changes to held ticket payments. Material updates may require renewed in-app acceptance. The &quot;Last updated&quot; date at the top shows the latest revision. Continued use after a non-material update means you acknowledge the revised policy.</p><h2>15. Contact</h2>
-<p>Privacy questions: privacy@worl.io. You can also review the web copy of this policy at https://medayad45.github.io/Worlio-policy/ and the Terms of Service at https://medayad45.github.io/worlio-terms/. In the app, both documents are available from Settings, then Privacy.</p>
-    <footer>
-      <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">Terms of Service</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
-    </footer>
+    <div class="brand">
+      <img src="logo.jpg" alt="Worlio">
+    </div>
+    <nav class="langs" aria-label="Language">
+      <button type="button" data-set-lang="ar">العربية</button>
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="es">Español</button>
+      <button type="button" data-set-lang="fr">Français</button>
+      <button type="button" data-set-lang="pt">Português</button>
+    </nav>
+    <article class="doc" data-lang="ar" lang="ar" dir="rtl" hidden>
+      <h1>سياسة الخصوصية</h1>
+      <p class="meta">آخر تحديث: 29 ديسمبر 2026</p>
+      <h2>1. عن ورليو</h2>
+      <p>ورليو يشغّل موقع worl.io وتطبيقات ورليو، بما فيها نسخة Pi. هذه الصفحة توضح المعلومات الشخصية التي نجمعها، ولماذا نحتاجها، وكيف نستعملها ونشاركها، ومدة الاحتفاظ بها، وما يمكنك أن تطلبه منا. تنطبق على الزبناء ومقدمي الخدمات والزوار.</p>
+      <h2>2. أين تنطبق هذه السياسة</h2>
+      <p>تغطي هذه السياسة موقع ورليو وتطبيق الويب وتطبيقات الجوال، في وضع الزبون ووضع مقدم الخدمة، وأدوات الإدارة التي تتعامل مع البيانات الشخصية. لشبكة Pi سياسة خصوصية خاصة بها. عندما تسجّل الدخول أو تدفع عبر Pi، تعالج Pi بياناتك أيضاً وفق تلك السياسة.</p>
+      <h2>3. المعلومات التي نجمعها</h2>
+      <p>نجمع ما نحتاجه لتشغيل حسابك ونشاطك على ورليو. بالنسبة للحساب قد يشمل ذلك الاسم الظاهر والبريد واسم مستخدم Pi ومعرّف مستخدم Pi وصورة الملف واللغة والدور والتفضيلات. إذا كنت مقدم خدمة، نحتفظ أيضاً بملفك التجاري والقوائم وتفاصيل الفعالية أو الرحلة وهوية Pi للصرف التي تؤكدها وحالة الصرف. بالنسبة للطلبات نحتفظ بالحجوزات والتذاكر والمبالغ والرسوم ومعرّفات الدفع والملاحظات وحالة التسوية. نحتفظ بالرسائل التي ترسلها داخل ورليو. ونحتفظ أيضاً ببيانات تقنية مثل إصدار التطبيق واللغة وعنوان IP والتشخيصات، والموقع التقريبي إذا فعّلت الموقع، إضافة إلى نسخة السياسة التي قبلتها ووقت القبول. لا نطلب أبداً عبارة استرداد محفظة Pi أو البذرة أو المفاتيح الخاصة، ولا نخزّنها.</p>
+      <h2>4. كيف نستعملها</h2>
+      <p>نستعمل هذه المعلومات لإنشاء الحسابات وحمايتها، وتشغيل السوق والفعاليات والمتاجر والأخبار والمحفظة والرسائل، وإصدار التذاكر، ومعالجة المدفوعات، والاحتفاظ بسجلات التسوية، وحساب الرسوم، ومنع الاحتيال والصرف المكرر، ودعم المستخدمين، وإرسال إشعارات الخدمة، والوفاء بالواجبات القانونية، والحفاظ على استقرار الخدمة. نحن لا نبيع المعلومات الشخصية.</p>
+      <h2>5. الدخول عبر Pi</h2>
+      <p>في Worlio Pi تسجّل الدخول عبر Pi. نحتفظ بمعرّف مستخدم Pi واسم المستخدم حتى يبقى ملفك في ورليو مرتبطاً بذلك الحساب، وحتى يمكن توجيه الأرباح المؤهلة إلى حساب Pi الذي تؤكده. شارة التوثيق داخل التطبيق تعني أن Pi أكدت الدخول لصالح ورليو. أي تحقق من الهوية تجريه شبكة Pi تتولاه Pi، وليس عبر رفع مستندات إلى ورليو. يمكنك مراجعة صلاحيات Pi أو سحبها من تطبيق Pi عندما تتيح Pi ذلك.</p>
+      <h2>6. سجلات الدفع</h2>
+      <p>عندما تدفع عبر Pi، نحتفظ بمعرّف الدفع والمبلغ والملاحظة ومرجع المحفظة الذي تعيّنه Pi، وما إذا اكتمل الدفع. نستعمل هذه السجلات لتسليم التذكرة أو المنتج أو الخدمة، ولإظهار ما إذا كانت الأرباح محجوزة أو جاهزة للصرف أو مدفوعة أو مردودة.</p>
+      <h2>7. سجلات التذاكر المحجوزة</h2>
+      <p>بالنسبة لتذكرة فعالية أو رحلة موجهة مدفوعة عبر Pi، نحتفظ بسجل تسوية يربط المشتري ومقدم الخدمة والطلب والمبلغ المدفوع ورسوم المنصة وصافي مبلغ مقدم الخدمة. أثناء حجز المال، يتيح هذا السجل للمشتري أن يرى أن الدفع محجوز، ولمقدم الخدمة أن يرى الربح قبل الصرف. نحتفظ به المدة اللازمة لإتمام صرف أو رد لاحق، ومعالجة نزاع، ومنع صرف ثان، والوفاء بواجبات المحاسبة. قواعد الصرف والرد نفسها موجودة في شروط الخدمة.</p>
+      <h2>8. تفاصيل صرف مقدم الخدمة</h2>
+      <p>إذا كنت مقدم خدمة، نحتفظ بهوية Pi ووجهة الصرف التي تؤكدها، وحالة الصرف، وسجلات الأرباح. يذهب الصرف فقط إلى المستلم الذي تعيّنه Pi لتلك الدفعة. قد نحتفظ بمعرّف الصرف ومرجع السجل لإثبات أن الدفع تم مرة واحدة. لا يرى المستخدمون الآخرون تفاصيل صرفك الخاصة، إلا ما هو علني أصلاً على سجل Pi أو ما تختار نشره.</p>
+      <h2>9. مع من نشارك المعلومات</h2>
+      <p>نشارك المعلومات فقط لتشغيل ورليو: مزودو الاستضافة وقاعدة البيانات والإشعارات، وشبكة Pi للدخول والمدفوعات التي تبدأها، والسلطات عندما يفرض القانون ذلك. لا يجوز لهؤلاء المزودين استعمال البيانات إلا لخدمة ورليو. يمكن أن يرى المستخدمون الآخرون القوائم والمنشورات وحقول الملف العلنية، حسب إعدادات خصوصيتك. ويرى مقدم الخدمة تفاصيل الطلب والتذكرة اللازمة لتنفيذ شرائك.</p>
+      <h2>10. السجل العلني</h2>
+      <p>قد تظهر مدفوعات Pi وعمليات الصرف على سجل Pi. قد تكون عناوين المحافظ والمبالغ والملاحظات ومعرّفات المعاملات علنية. لا يستطيع ورليو محو سجل مؤكد على السلسلة. إذا طلبت حذف بيانات حسابك، نحذف أو نجعل مجهولاً ما نتحكم فيه. قد تبقى سجلات السلسلة، والسجلات التي يجب أن نحتفظ بها للأمان أو النزاعات أو القانون.</p>
+      <h2>11. مدة الاحتفاظ بالبيانات</h2>
+      <p>نحتفظ ببيانات الحساب ما دام حسابك نشطاً. ونحتفظ بالطلبات والتذاكر ومعرّفات الدفع وسجلات التسوية للمدة اللازمة لتقديم الخدمة، وإنهاء المدفوعات المحجوزة، ومعالجة الردود أو النزاعات، ومنع الاحتيال، والوفاء بالواجبات القانونية أو المحاسبية. نستعمل ضوابط وصول، وتحققاً من الدفع على الخادم، واتصالات مشفّرة. لا توجد خدمة على الإنترنت آمنة تماماً. يرجى حماية أجهزتك وحساب Pi.</p>
+      <h2>12. خياراتك</h2>
+      <p>حسب مكان إقامتك، يمكنك أن تطلب الاطلاع على بياناتك الشخصية أو تصحيحها أو حذفها أو تصديرها، أو الاعتراض على بعض الاستعمالات أو تقييدها. يمكنك تغيير إعدادات خصوصية الملف داخل التطبيق. راسلنا لتقديم طلب. قد نحتاج إلى التأكد من هويتك قبل التنفيذ. قد نحتفظ بسجلات الدفع والتسوية المكتملة عندما يفرض القانون ذلك أو توجد حاجة أمنية حقيقية.</p>
+      <h2>13. الأطفال</h2>
+      <p>ورليو غير موجّه للأطفال دون 13 سنة، أو دون السن الأدنى الأعلى في بلدك. لا نجمع عن علم بيانات شخصية من الأطفال. إذا كنت تظن أن طفلاً أعطانا بيانات، راسلنا وسنحذفها.</p>
+      <h2>14. التغييرات</h2>
+      <p>قد نحدّث هذه السياسة عندما يتغير المنتج أو القانون أو ممارسات الأمان. إذا كان التغيير جوهرياً، قد نطلب منك قبولها مرة أخرى داخل التطبيق. التاريخ في الأعلى يبيّن آخر مراجعة.</p>
+      <h2>15. التواصل</h2>
+      <p>أسئلة الخصوصية: privacy@worl.io</p>
+      <footer>
+        <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">شروط الخدمة</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
+      </footer>
+    </article>
+    <article class="doc" data-lang="en" lang="en" dir="ltr">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: 29 December 2026</p>
+      <h2>1. About Worlio</h2>
+      <p>Worlio runs worl.io and the Worlio apps, including the Pi edition. This policy explains what personal information we collect, why we need it, how we use and share it, how long we keep it, and what you can ask us to do. It applies to customers, providers, and visitors.</p>
+      <h2>2. Where this policy applies</h2>
+      <p>This policy covers the Worlio website, the web app, and the mobile apps, in customer mode, provider mode, and the admin tools that handle personal data. Pi Network has its own privacy policy. When you sign in or pay with Pi, Pi also processes your data under that policy.</p>
+      <h2>3. Information we collect</h2>
+      <p>We collect what we need to run your account and your activity on Worlio. For an account, that can include your display name, email, Pi username, Pi user id, profile photo, language, role, and preferences. If you are a provider, we also keep your business profile, listings, event or trip details, the Pi payout identity you confirm, and payout status. For orders we keep bookings, tickets, amounts, fees, payment identifiers, memos, and settlement status. We keep messages you send in Worlio. We also keep technical data such as app version, language, IP address, diagnostics, and approximate location if you turn location on, plus the policy version you accepted and the time you accepted it. We never ask for your Pi recovery phrase, seed, or private keys, and we do not store them.</p>
+      <h2>4. How we use it</h2>
+      <p>We use this information to create and protect accounts, run the marketplace, events, shops, news, wallet, and messages, issue tickets, process payments, keep settlement records, calculate fees, prevent fraud and double payouts, support users, send service notices, meet legal duties, and keep the service reliable. We do not sell personal information.</p>
+      <h2>5. Pi sign-in</h2>
+      <p>On Worlio Pi you sign in with Pi. We keep your Pi user id and username so your Worlio profile stays linked to that account, and so eligible payouts can go to the Pi account you confirm. The identity badge in the app means Pi confirmed the sign-in for Worlio. Any identity check run by Pi Network is handled by Pi, not by uploading documents to Worlio. You can review or withdraw Pi permissions in the Pi app when Pi offers that control.</p>
+      <h2>6. Payment records</h2>
+      <p>When you pay with Pi, we keep the payment identifier, amount, memo, the wallet reference Pi assigns, and whether the payment completed. We use those records to deliver the ticket, product, or service, and to show whether earnings are held, ready to release, paid, or refunded.</p>
+      <h2>7. Held ticket records</h2>
+      <p>For an event or guided-trip ticket paid in Pi, we keep a settlement record that links the buyer, the provider, the order, the amount paid, the platform fee, and the provider&#x27;s net amount. While the money is held, that record lets the buyer see that the payment is held and lets the provider see the earning before payout. We keep it long enough to finish a later release or refund, handle a dispute, stop a second payout, and meet accounting duties. The payout and refund rules themselves are in the Terms of Service.</p>
+      <h2>8. Provider payout details</h2>
+      <p>If you are a provider, we keep the Pi identity and payout destination you confirm, payout status, and earnings records. A payout goes only to the recipient Pi assigns for that payment. We may keep the payout identifier and ledger reference to show that the payment was made once. Other users do not see your private payout details, except what is already public on the Pi ledger or what you choose to publish.</p>
+      <h2>9. Who we share information with</h2>
+      <p>We share information only to run Worlio: hosting, database, and notification providers; Pi Network for sign-in and payments you start; and authorities when the law requires it. Those providers may use the data only to serve Worlio. Listings, posts, and public profile fields can be seen by other users, depending on your privacy settings. A provider sees the order and ticket details needed to fulfill your purchase.</p>
+      <h2>10. Public ledger</h2>
+      <p>Pi payments and payouts can appear on the Pi ledger. Wallet addresses, amounts, memos, and transaction identifiers may be public. Worlio cannot erase a confirmed ledger record. If you ask us to delete your account data, we delete or anonymize what we control. Ledger records, and records we must keep for security, disputes, or the law, may remain.</p>
+      <h2>11. How long we keep data</h2>
+      <p>We keep account data while your account is active. We keep orders, tickets, payment identifiers, and settlement records for as long as needed to provide the service, finish held payments, handle refunds or disputes, prevent fraud, and meet legal or accounting duties. We use access controls, server-side payment checks, and encrypted connections. No online service is completely secure. Please protect your devices and your Pi account.</p>
+      <h2>12. Your choices</h2>
+      <p>Depending on where you live, you may ask to access, correct, delete, or export your personal data, or to object to or limit certain uses. You can change profile privacy settings in the app. Write to us to make a request. We may need to confirm it is you before we act. We may keep completed payment and settlement records when the law or a real security need requires it.</p>
+      <h2>13. Children</h2>
+      <p>Worlio is not meant for children under 13, or under the higher minimum age in your country. We do not knowingly collect personal data from children. If you think a child has given us data, contact us and we will delete it.</p>
+      <h2>14. Changes</h2>
+      <p>We may update this policy when the product, the law, or our security practices change. If the change is material, we may ask you to accept it again in the app. The date at the top shows the latest revision.</p>
+      <h2>15. Contact</h2>
+      <p>Questions about privacy: privacy@worl.io</p>
+      <footer>
+        <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">Terms of Service</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
+      </footer>
+    </article>
+    <article class="doc" data-lang="es" lang="es" dir="ltr" hidden>
+      <h1>Política de privacidad</h1>
+      <p class="meta">Última actualización: 29 de diciembre de 2026</p>
+      <h2>1. Sobre Worlio</h2>
+      <p>Worlio opera worl.io y las aplicaciones de Worlio, incluida la edición Pi. Esta política explica qué información personal recogemos, por qué la necesitamos, cómo la usamos y compartimos, cuánto tiempo la conservamos y qué puedes pedirnos. Se aplica a clientes, proveedores y visitantes.</p>
+      <h2>2. Dónde se aplica</h2>
+      <p>Esta política cubre el sitio de Worlio, la aplicación web y las aplicaciones móviles, en modo cliente, modo proveedor y las herramientas de administración que tratan datos personales. Pi Network tiene su propia política de privacidad. Cuando inicias sesión o pagas con Pi, Pi también trata tus datos según esa política.</p>
+      <h2>3. Información que recogemos</h2>
+      <p>Recogemos lo necesario para gestionar tu cuenta y tu actividad en Worlio. De la cuenta puede incluir el nombre visible, el correo, el usuario de Pi, el identificador de Pi, la foto de perfil, el idioma, el rol y las preferencias. Si eres proveedor, también guardamos tu perfil comercial, anuncios, detalles del evento o viaje, la identidad de cobro de Pi que confirmas y el estado del pago. De los pedidos guardamos reservas, entradas, importes, comisiones, identificadores de pago, memos y el estado de la liquidación. Guardamos los mensajes que envías en Worlio. También guardamos datos técnicos como la versión de la app, el idioma, la dirección IP, diagnósticos y la ubicación aproximada si activas la ubicación, además de la versión de la política que aceptaste y cuándo la aceptaste. Nunca pedimos tu frase de recuperación, semilla o claves privadas de Pi, y no las guardamos.</p>
+      <h2>4. Cómo la usamos</h2>
+      <p>Usamos esta información para crear y proteger cuentas, operar el mercado, eventos, tiendas, noticias, cartera y mensajes, emitir entradas, procesar pagos, conservar registros de liquidación, calcular comisiones, evitar fraudes y pagos duplicados, atender a usuarios, enviar avisos del servicio, cumplir obligaciones legales y mantener el servicio estable. No vendemos información personal.</p>
+      <h2>5. Inicio de sesión con Pi</h2>
+      <p>En Worlio Pi inicias sesión con Pi. Guardamos tu identificador y usuario de Pi para que tu perfil de Worlio siga vinculado a esa cuenta, y para que los cobros elegibles puedan ir a la cuenta de Pi que confirmas. La insignia de identidad en la app significa que Pi confirmó el inicio de sesión para Worlio. Cualquier comprobación de identidad de Pi Network la realiza Pi, no mediante documentos subidos a Worlio. Puedes revisar o retirar permisos de Pi en la app de Pi cuando Pi ofrezca ese control.</p>
+      <h2>6. Registros de pago</h2>
+      <p>Cuando pagas con Pi, guardamos el identificador del pago, el importe, el memo, la referencia de cartera que asigna Pi y si el pago se completó. Usamos esos registros para entregar la entrada, el producto o el servicio, y para mostrar si las ganancias están retenidas, listas para liberar, pagadas o reembolsadas.</p>
+      <h2>7. Registros de entradas retenidas</h2>
+      <p>En una entrada de evento o viaje guiado pagada con Pi, guardamos un registro de liquidación que vincula al comprador, al proveedor, el pedido, el importe pagado, la comisión de la plataforma y el importe neto del proveedor. Mientras el dinero está retenido, ese registro permite al comprador ver que el pago está retenido y al proveedor ver la ganancia antes del cobro. Lo conservamos el tiempo necesario para completar una liberación o un reembolso posterior, tratar una disputa, impedir un segundo pago y cumplir deberes contables. Las reglas de cobro y reembolso están en los Términos de servicio.</p>
+      <h2>8. Datos de cobro del proveedor</h2>
+      <p>Si eres proveedor, guardamos la identidad de Pi y el destino de cobro que confirmas, el estado del pago y los registros de ganancias. Un cobro va solo al destinatario que Pi asigna para ese pago. Podemos guardar el identificador del cobro y la referencia del libro para demostrar que el pago se hizo una sola vez. Otros usuarios no ven tus datos privados de cobro, salvo lo que ya es público en el libro de Pi o lo que tú decides publicar.</p>
+      <h2>9. Con quién compartimos información</h2>
+      <p>Compartimos información solo para operar Worlio: proveedores de alojamiento, base de datos y notificaciones; Pi Network para el inicio de sesión y los pagos que inicias; y las autoridades cuando la ley lo exige. Esos proveedores solo pueden usar los datos para servir a Worlio. Los anuncios, publicaciones y campos públicos del perfil pueden verlos otros usuarios, según tu configuración de privacidad. Un proveedor ve los datos del pedido y de la entrada necesarios para cumplir tu compra.</p>
+      <h2>10. Libro público</h2>
+      <p>Los pagos y cobros de Pi pueden aparecer en el libro de Pi. Las direcciones de cartera, importes, memos e identificadores de transacción pueden ser públicos. Worlio no puede borrar un registro confirmado en el libro. Si nos pides borrar los datos de tu cuenta, borramos o anonimizamos lo que controlamos. Pueden permanecer los registros del libro y los que debamos conservar por seguridad, disputas o la ley.</p>
+      <h2>11. Cuánto tiempo conservamos los datos</h2>
+      <p>Conservamos los datos de la cuenta mientras tu cuenta esté activa. Conservamos pedidos, entradas, identificadores de pago y registros de liquidación el tiempo necesario para prestar el servicio, terminar pagos retenidos, tratar reembolsos o disputas, evitar fraudes y cumplir deberes legales o contables. Usamos controles de acceso, comprobaciones de pago en el servidor y conexiones cifradas. Ningún servicio en línea es completamente seguro. Protege tus dispositivos y tu cuenta de Pi.</p>
+      <h2>12. Tus opciones</h2>
+      <p>Según dónde vivas, puedes pedir acceder, corregir, borrar o exportar tus datos personales, u oponerte a ciertos usos o limitarlos. Puedes cambiar la privacidad del perfil en la app. Escríbenos para hacer una solicitud. Puede que necesitemos confirmar que eres tú antes de actuar. Podemos conservar registros de pagos y liquidaciones completados cuando la ley o una necesidad real de seguridad lo exija.</p>
+      <h2>13. Menores</h2>
+      <p>Worlio no está dirigido a menores de 13 años, o de la edad mínima superior de tu país. No recogemos a sabiendas datos personales de menores. Si crees que un menor nos ha dado datos, escríbenos y los borraremos.</p>
+      <h2>14. Cambios</h2>
+      <p>Podemos actualizar esta política cuando cambien el producto, la ley o nuestras prácticas de seguridad. Si el cambio es importante, podemos pedirte que la aceptes de nuevo en la app. La fecha de arriba muestra la última revisión.</p>
+      <h2>15. Contacto</h2>
+      <p>Preguntas de privacidad: privacy@worl.io</p>
+      <footer>
+        <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">Términos de servicio</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
+      </footer>
+    </article>
+    <article class="doc" data-lang="fr" lang="fr" dir="ltr" hidden>
+      <h1>Politique de confidentialité</h1>
+      <p class="meta">Dernière mise à jour : 29 décembre 2026</p>
+      <h2>1. À propos de Worlio</h2>
+      <p>Worlio exploite worl.io et les applications Worlio, y compris l&#x27;édition Pi. Cette politique explique quelles informations personnelles nous collectons, pourquoi nous en avons besoin, comment nous les utilisons et les partageons, combien de temps nous les conservons, et ce que vous pouvez nous demander. Elle s&#x27;applique aux clients, aux prestataires et aux visiteurs.</p>
+      <h2>2. Où cette politique s&#x27;applique</h2>
+      <p>Cette politique couvre le site Worlio, l&#x27;application web et les applications mobiles, en mode client, en mode prestataire, et les outils d&#x27;administration qui traitent des données personnelles. Pi Network a sa propre politique de confidentialité. Lorsque vous vous connectez ou payez avec Pi, Pi traite aussi vos données selon cette politique.</p>
+      <h2>3. Informations que nous collectons</h2>
+      <p>Nous collectons ce dont nous avons besoin pour gérer votre compte et votre activité sur Worlio. Pour un compte, cela peut inclure le nom affiché, l&#x27;e-mail, le nom d&#x27;utilisateur Pi, l&#x27;identifiant Pi, la photo de profil, la langue, le rôle et les préférences. Si vous êtes prestataire, nous conservons aussi votre profil professionnel, vos annonces, les détails de l&#x27;événement ou du voyage, l&#x27;identité de versement Pi que vous confirmez, et le statut du versement. Pour les commandes, nous conservons les réservations, billets, montants, frais, identifiants de paiement, mémos et le statut de règlement. Nous conservons les messages que vous envoyez dans Worlio. Nous conservons aussi des données techniques comme la version de l&#x27;application, la langue, l&#x27;adresse IP, les diagnostics, et la position approximative si vous activez la localisation, ainsi que la version de la politique acceptée et la date d&#x27;acceptation. Nous ne demandons jamais votre phrase de récupération, votre seed ou vos clés privées Pi, et nous ne les stockons pas.</p>
+      <h2>4. Comment nous les utilisons</h2>
+      <p>Nous utilisons ces informations pour créer et protéger les comptes, faire fonctionner la marketplace, les événements, les boutiques, les actualités, le portefeuille et les messages, émettre les billets, traiter les paiements, conserver les registres de règlement, calculer les frais, empêcher la fraude et les doubles versements, aider les utilisateurs, envoyer les avis de service, respecter les obligations légales et garder le service fiable. Nous ne vendons pas d&#x27;informations personnelles.</p>
+      <h2>5. Connexion avec Pi</h2>
+      <p>Sur Worlio Pi, vous vous connectez avec Pi. Nous conservons votre identifiant et votre nom d&#x27;utilisateur Pi afin que votre profil Worlio reste lié à ce compte, et afin que les versements éligibles puissent aller vers le compte Pi que vous confirmez. Le badge d&#x27;identité dans l&#x27;application signifie que Pi a confirmé la connexion pour Worlio. Toute vérification d&#x27;identité menée par Pi Network est gérée par Pi, et non par l&#x27;envoi de documents à Worlio. Vous pouvez revoir ou retirer les autorisations Pi dans l&#x27;application Pi lorsque Pi propose ce contrôle.</p>
+      <h2>6. Registres de paiement</h2>
+      <p>Lorsque vous payez avec Pi, nous conservons l&#x27;identifiant du paiement, le montant, le mémo, la référence de portefeuille attribuée par Pi, et si le paiement a abouti. Nous utilisons ces registres pour livrer le billet, le produit ou le service, et pour indiquer si les gains sont retenus, prêts à être versés, payés ou remboursés.</p>
+      <h2>7. Registres des billets retenus</h2>
+      <p>Pour un billet d&#x27;événement ou de voyage guidé payé en Pi, nous conservons un registre de règlement qui relie l&#x27;acheteur, le prestataire, la commande, le montant payé, les frais de plateforme et le montant net du prestataire. Tant que l&#x27;argent est retenu, ce registre permet à l&#x27;acheteur de voir que le paiement est retenu et au prestataire de voir le gain avant le versement. Nous le conservons le temps nécessaire pour terminer un versement ou un remboursement ultérieur, traiter un litige, empêcher un second versement et respecter les obligations comptables. Les règles de versement et de remboursement figurent dans les Conditions d&#x27;utilisation.</p>
+      <h2>8. Données de versement du prestataire</h2>
+      <p>Si vous êtes prestataire, nous conservons l&#x27;identité Pi et la destination de versement que vous confirmez, le statut du versement et les registres de gains. Un versement va uniquement au destinataire que Pi attribue pour ce paiement. Nous pouvons conserver l&#x27;identifiant du versement et la référence du registre pour montrer que le paiement a été fait une seule fois. Les autres utilisateurs ne voient pas vos données privées de versement, sauf ce qui est déjà public sur le registre Pi ou ce que vous choisissez de publier.</p>
+      <h2>9. Avec qui nous partageons les informations</h2>
+      <p>Nous partageons des informations uniquement pour faire fonctionner Worlio : prestataires d&#x27;hébergement, de base de données et de notification ; Pi Network pour la connexion et les paiements que vous lancez ; et les autorités lorsque la loi l&#x27;exige. Ces prestataires ne peuvent utiliser les données que pour servir Worlio. Les annonces, publications et champs publics du profil peuvent être vus par d&#x27;autres utilisateurs, selon vos paramètres de confidentialité. Un prestataire voit les détails de commande et de billet nécessaires pour honorer votre achat.</p>
+      <h2>10. Registre public</h2>
+      <p>Les paiements et versements Pi peuvent apparaître sur le registre Pi. Les adresses de portefeuille, montants, mémos et identifiants de transaction peuvent être publics. Worlio ne peut pas effacer un enregistrement confirmé sur le registre. Si vous nous demandez de supprimer les données de votre compte, nous supprimons ou anonymisons ce que nous contrôlons. Les enregistrements du registre, et ceux que nous devons conserver pour la sécurité, les litiges ou la loi, peuvent rester.</p>
+      <h2>11. Durée de conservation</h2>
+      <p>Nous conservons les données de compte tant que votre compte est actif. Nous conservons les commandes, billets, identifiants de paiement et registres de règlement aussi longtemps que nécessaire pour fournir le service, terminer les paiements retenus, traiter les remboursements ou litiges, empêcher la fraude et respecter les obligations légales ou comptables. Nous utilisons des contrôles d&#x27;accès, des vérifications de paiement côté serveur et des connexions chiffrées. Aucun service en ligne n&#x27;est totalement sûr. Protégez vos appareils et votre compte Pi.</p>
+      <h2>12. Vos choix</h2>
+      <p>Selon votre lieu de résidence, vous pouvez demander l&#x27;accès, la correction, la suppression ou l&#x27;export de vos données personnelles, ou vous opposer à certains usages ou les limiter. Vous pouvez modifier la confidentialité du profil dans l&#x27;application. Écrivez-nous pour faire une demande. Nous pouvons devoir confirmer votre identité avant d&#x27;agir. Nous pouvons conserver les registres de paiement et de règlement terminés lorsque la loi ou un besoin réel de sécurité l&#x27;exige.</p>
+      <h2>13. Enfants</h2>
+      <p>Worlio ne s&#x27;adresse pas aux enfants de moins de 13 ans, ou de l&#x27;âge minimum plus élevé de votre pays. Nous ne collectons pas sciemment de données personnelles d&#x27;enfants. Si vous pensez qu&#x27;un enfant nous a transmis des données, contactez-nous et nous les supprimerons.</p>
+      <h2>14. Modifications</h2>
+      <p>Nous pouvons mettre à jour cette politique lorsque le produit, la loi ou nos pratiques de sécurité changent. Si le changement est important, nous pouvons vous demander de l&#x27;accepter à nouveau dans l&#x27;application. La date en haut indique la dernière révision.</p>
+      <h2>15. Contact</h2>
+      <p>Questions de confidentialité : privacy@worl.io</p>
+      <footer>
+        <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">Conditions d&#x27;utilisation</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
+      </footer>
+    </article>
+    <article class="doc" data-lang="pt" lang="pt" dir="ltr" hidden>
+      <h1>Política de privacidade</h1>
+      <p class="meta">Última atualização: 29 de dezembro de 2026</p>
+      <h2>1. Sobre o Worlio</h2>
+      <p>O Worlio opera o worl.io e as aplicações Worlio, incluindo a edição Pi. Esta política explica que informações pessoais recolhemos, porque precisamos delas, como as usamos e partilhamos, durante quanto tempo as conservamos e o que pode pedir-nos. Aplica-se a clientes, prestadores e visitantes.</p>
+      <h2>2. Onde esta política se aplica</h2>
+      <p>Esta política cobre o site do Worlio, a aplicação web e as aplicações móveis, no modo cliente, no modo prestador e nas ferramentas de administração que tratam dados pessoais. A Pi Network tem a sua própria política de privacidade. Quando inicia sessão ou paga com Pi, a Pi também trata os seus dados segundo essa política.</p>
+      <h2>3. Informações que recolhemos</h2>
+      <p>Recolhemos o necessário para gerir a sua conta e a sua atividade no Worlio. Da conta, isso pode incluir o nome visível, o email, o nome de utilizador Pi, o identificador Pi, a foto de perfil, o idioma, a função e as preferências. Se for prestador, também guardamos o perfil comercial, os anúncios, os detalhes do evento ou da viagem, a identidade de pagamento Pi que confirma e o estado do pagamento. Das encomendas guardamos reservas, bilhetes, montantes, taxas, identificadores de pagamento, memos e o estado da liquidação. Guardamos as mensagens que envia no Worlio. Também guardamos dados técnicos como a versão da aplicação, o idioma, o endereço IP, diagnósticos e a localização aproximada se ativar a localização, além da versão da política que aceitou e da hora em que a aceitou. Nunca pedimos a frase de recuperação, a seed ou as chaves privadas da Pi, e não as guardamos.</p>
+      <h2>4. Como as usamos</h2>
+      <p>Usamos estas informações para criar e proteger contas, operar o mercado, eventos, lojas, notícias, carteira e mensagens, emitir bilhetes, processar pagamentos, conservar registos de liquidação, calcular taxas, impedir fraude e pagamentos duplicados, apoiar utilizadores, enviar avisos do serviço, cumprir deveres legais e manter o serviço estável. Não vendemos informações pessoais.</p>
+      <h2>5. Início de sessão com Pi</h2>
+      <p>No Worlio Pi, inicia sessão com a Pi. Guardamos o seu identificador e nome de utilizador Pi para que o perfil Worlio continue ligado a essa conta, e para que os pagamentos elegíveis possam ir para a conta Pi que confirma. O distintivo de identidade na aplicação significa que a Pi confirmou o início de sessão para o Worlio. Qualquer verificação de identidade feita pela Pi Network é tratada pela Pi, e não pelo envio de documentos ao Worlio. Pode rever ou retirar permissões da Pi na aplicação Pi quando a Pi disponibilizar esse controlo.</p>
+      <h2>6. Registos de pagamento</h2>
+      <p>Quando paga com Pi, guardamos o identificador do pagamento, o montante, o memo, a referência da carteira atribuída pela Pi e se o pagamento foi concluído. Usamos esses registos para entregar o bilhete, o produto ou o serviço, e para mostrar se os ganhos estão retidos, prontos a libertar, pagos ou reembolsados.</p>
+      <h2>7. Registos de bilhetes retidos</h2>
+      <p>Num bilhete de evento ou viagem guiada pago em Pi, guardamos um registo de liquidação que liga o comprador, o prestador, a encomenda, o montante pago, a taxa da plataforma e o montante líquido do prestador. Enquanto o dinheiro está retido, esse registo permite ao comprador ver que o pagamento está retido e ao prestador ver o ganho antes do pagamento. Conservamo-lo o tempo necessário para concluir uma libertação ou um reembolso posterior, tratar um litígio, impedir um segundo pagamento e cumprir deveres contabilísticos. As regras de pagamento e reembolso estão nos Termos de serviço.</p>
+      <h2>8. Dados de pagamento do prestador</h2>
+      <p>Se for prestador, guardamos a identidade Pi e o destino de pagamento que confirma, o estado do pagamento e os registos de ganhos. Um pagamento vai apenas para o destinatário que a Pi atribui a esse pagamento. Podemos guardar o identificador do pagamento e a referência do livro para mostrar que o pagamento foi feito uma só vez. Os outros utilizadores não veem os seus dados privados de pagamento, exceto o que já é público no livro da Pi ou o que escolher publicar.</p>
+      <h2>9. Com quem partilhamos informações</h2>
+      <p>Partilhamos informações apenas para operar o Worlio: prestadores de alojamento, base de dados e notificações; a Pi Network para o início de sessão e os pagamentos que inicia; e as autoridades quando a lei o exige. Esses prestadores só podem usar os dados para servir o Worlio. Anúncios, publicações e campos públicos do perfil podem ser vistos por outros utilizadores, conforme as suas definições de privacidade. Um prestador vê os detalhes da encomenda e do bilhete necessários para cumprir a sua compra.</p>
+      <h2>10. Livro público</h2>
+      <p>Os pagamentos e transferências Pi podem aparecer no livro da Pi. Endereços de carteira, montantes, memos e identificadores de transação podem ser públicos. O Worlio não pode apagar um registo confirmado no livro. Se nos pedir para apagar os dados da conta, apagamos ou anonimizamos o que controlamos. Os registos do livro, e os que devemos conservar por segurança, litígios ou lei, podem permanecer.</p>
+      <h2>11. Durante quanto tempo conservamos os dados</h2>
+      <p>Conservamos os dados da conta enquanto a conta estiver ativa. Conservamos encomendas, bilhetes, identificadores de pagamento e registos de liquidação durante o tempo necessário para prestar o serviço, concluir pagamentos retidos, tratar reembolsos ou litígios, impedir fraude e cumprir deveres legais ou contabilísticos. Usamos controlos de acesso, verificações de pagamento no servidor e ligações encriptadas. Nenhum serviço online é totalmente seguro. Proteja os seus dispositivos e a sua conta Pi.</p>
+      <h2>12. As suas opções</h2>
+      <p>Consoante o local onde vive, pode pedir acesso, correção, eliminação ou exportação dos seus dados pessoais, ou opor-se a certos usos ou limitá-los. Pode alterar a privacidade do perfil na aplicação. Escreva-nos para fazer um pedido. Podemos precisar de confirmar que é você antes de agir. Podemos conservar registos de pagamentos e liquidações concluídos quando a lei ou uma necessidade real de segurança o exigir.</p>
+      <h2>13. Crianças</h2>
+      <p>O Worlio não se destina a crianças com menos de 13 anos, ou com menos da idade mínima superior do seu país. Não recolhemos conscientemente dados pessoais de crianças. Se achar que uma criança nos deu dados, contacte-nos e iremos apagá-los.</p>
+      <h2>14. Alterações</h2>
+      <p>Podemos atualizar esta política quando o produto, a lei ou as nossas práticas de segurança mudarem. Se a alteração for relevante, podemos pedir-lhe que a aceite novamente na aplicação. A data no topo mostra a revisão mais recente.</p>
+      <h2>15. Contacto</h2>
+      <p>Questões de privacidade: privacy@worl.io</p>
+      <footer>
+        <p>Worlio · <a href="https://medayad45.github.io/worlio-terms/">Termos de serviço</a> · <a href="mailto:privacy@worl.io">privacy@worl.io</a></p>
+      </footer>
+    </article>
   </main>
+  <script>
+    const supported = ["ar", "en", "es", "fr", "pt"];
+    const titles = {"ar": "سياسة الخصوصية · ورليو", "en": "Privacy Policy · Worlio", "es": "Política de privacidad · Worlio", "fr": "Politique de confidentialité · Worlio", "pt": "Política de privacidade · Worlio"};
+    function pickLang() {
+      const saved = localStorage.getItem("worlio_legal_lang");
+      if (supported.includes(saved)) return saved;
+      const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+      return supported.includes(nav) ? nav : "en";
+    }
+    function showLang(code) {
+      document.documentElement.lang = code;
+      document.documentElement.dir = code === "ar" ? "rtl" : "ltr";
+      document.title = titles[code];
+      document.querySelectorAll(".doc").forEach((el) => {
+        el.hidden = el.dataset.lang !== code;
+      });
+      document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+        btn.setAttribute("aria-pressed", btn.dataset.setLang === code ? "true" : "false");
+      });
+      localStorage.setItem("worlio_legal_lang", code);
+    }
+    document.querySelectorAll("[data-set-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => showLang(btn.dataset.setLang));
+    });
+    showLang(pickLang());
+  </script>
 </body>
 </html>
